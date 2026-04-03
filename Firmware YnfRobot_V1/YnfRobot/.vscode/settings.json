@@ -1,0 +1,23 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "D:/ProgramApp/ESP_IDF/idf/v5.3.1/esp-idf/",
+  "idf.pythonInstallPath": "d:\\ProgramApp\\ESP_IDF\\idf_tools\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.portWin": "COM34",
+  "idf.toolsPathWin": "D:\\ProgramApp\\ESP_IDF\\idf_tools",
+  "idf.customExtraVars": {
+    "OPENOCD_SCRIPTS": "d:\\ProgramApp\\ESP_IDF\\idf_tools\\tools\\openocd-esp32\\v0.12.0-esp32-20240318/openocd-esp32/share/openocd/scripts",
+    "IDF_CCACHE_ENABLE": "1",
+    "ESP_ROM_ELF_DIR": "d:\\ProgramApp\\ESP_IDF\\idf_tools\\tools\\esp-rom-elfs\\20240305/",
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "D:\\ProgramApp\\ESP_IDF\\idf_tools\\tools\\esp-clang\\esp-18.1.2_20240912\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=D:\\ProgramApp\\ESP_IDF\\idf_tools\\tools\\riscv32-esp-elf\\esp-14.2.0_20241119\\riscv32-esp-elf\\bin\\riscv32-esp-elf-gcc.exe",
+    "--compile-commands-dir=${workspaceFolder}\\build"
+  ],
+  "idf.flashType": "UART"
+}
